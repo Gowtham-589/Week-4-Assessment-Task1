@@ -75,6 +75,7 @@ The support team can evaluate the assistant by reviewing a sample of completed c
 
 Finally, the team should compare response time and cost with the number of issues resolved. A short answer saves tokens, but a confusing answer may cause another contact. Measuring the entire conversation gives a better picture of the service customers actually receive.
 
+
 ### JSON
 
 {"order_id": 1042, "status": "in transit", "items": 3, "paid": true}
