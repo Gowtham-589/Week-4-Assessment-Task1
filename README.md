@@ -10,5 +10,4 @@ Install the dependency and run the script:
 py -m pip install tiktoken
 py Task1.py
 ```
-
 The script prints the comparison, token measurements, and cost estimate, then writes `Assessment Task1 - Report.md` in this folder.
