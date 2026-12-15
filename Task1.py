@@ -101,7 +101,6 @@ Cost = (input tokens × input price + output tokens × output price) / 1,000,000
 
 This estimate uses standard uncached text pricing and excludes tools, hosting and taxes. [OpenAI GPT-5.4 mini pricing](https://developers.openai.com/api/docs/models/gpt-5.4-mini)"""
 
-
 def main():
     recommendations = f"""## Recommendations
 
@@ -118,7 +117,6 @@ def main():
     output.write_text(report + "\n", encoding="utf-8")
     print(report.split("## Exact texts")[0])
     print(f"Saved {output}")
-
 
 def cost_per_month():
     chats = CHATS_PER_DAY * DAYS
